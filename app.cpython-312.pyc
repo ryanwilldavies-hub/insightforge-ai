@@ -1,0 +1,88 @@
+# 🚀 InsightForge AI v3.0 — Complete Sellable AI SaaS
+
+**The ultimate full-stack AI agent product — now with everything.**
+
+This is a **complete, production-ready, monetizable AI business** featuring:
+
+- **Supabase Authentication** (real login + user accounts)
+- **Multi-Agent Team** (Supervisor + Researcher + Analyst + Writer + Editor + Data Visualizer + Code Interpreter)
+- **Persistent Memory** (ChromaDB vector search across all reports)
+- **Email Delivery** (Resend — send reports directly to clients)
+- **Custom Branding** (change name, colors, logo)
+- **Revenue Dashboard** (with Stripe integration ready)
+- **Public Share Links** + API + Full Stripe monetization
+
+You now have a **real SaaS product** you can launch today and sell immediately.
+
+---
+
+## ✨ What's Included (Everything You Asked For)
+
+✅ Supabase Auth + Login UI  
+✅ Full Multi-Agent Stack (7 specialized agents)  
+✅ ChromaDB Persistent + Semantic Memory  
+✅ Resend Email Delivery  
+✅ Custom Branding System  
+✅ Revenue Analytics Dashboard  
+✅ Public Shareable Report Pages (`share.py`)  
+✅ Stripe Payments + Subscriptions  
+✅ FastAPI Backend for API Sales  
+✅ Docker + One-Click Deploy  
+✅ Professional Landing Page  
+
+---
+
+## 🛠️ Quick Start
+
+```bash
+pip install -r requirements.txt
+streamlit run app.py
+```
+
+**Required Keys** (add to `.env` or sidebar):
+- `GROQ_API_KEY` (free)
+- `SUPABASE_URL` + `SUPABASE_ANON_KEY` (free tier)
+- `RESEND_API_KEY` (for emails)
+- `STRIPE_SECRET_KEY`
+
+---
+
+## 💰 How to Sell & Make Money
+
+**Multiple Revenue Streams Ready:**
+- $49/month Pro Plan (unlimited reports + API)
+- $19 per report
+- API access ($99–499/mo)
+- White-label / Enterprise deals ($5k+)
+
+**Launch Path:**
+1. Deploy to Railway (recommended)
+2. Set up Supabase project (free)
+3. Add real Stripe + Resend keys
+4. Host `landing.html` on Vercel
+5. Start selling
+
+---
+
+## 📁 Key Files
+
+| File              | Purpose |
+|-------------------|---------|
+| `app.py`          | Complete SaaS UI (v3.0) |
+| `multi_agent.py`  | 7-agent LangGraph team |
+| `memory.py`       | ChromaDB persistent memory |
+| `auth.py`         | Supabase login system |
+| `email_sender.py` | Resend email delivery |
+| `share.py`        | Public report viewer |
+| `api.py`          | FastAPI backend |
+| `landing.html`    | Marketing site |
+
+---
+
+**You now have a full-featured, sellable AI SaaS product.**
+
+**Next steps?** Deploy it or tell me what to add next (more agents, public share pages, etc.).
+
+Built for you by Grok (xAI) — May 2026
+
+**Let's make you money.** 🚀
